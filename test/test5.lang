@@ -1,0 +1,4 @@
+var p = 7;
+var q = 6;
+var s = 0;
+s = p * q - 5;

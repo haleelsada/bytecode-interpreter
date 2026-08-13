@@ -1,0 +1,4 @@
+var x = 8;
+var y = 2;
+var z = 0;
+z = x / y + x;

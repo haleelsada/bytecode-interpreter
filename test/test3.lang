@@ -1,0 +1,4 @@
+var n = 4;
+var m = 2;
+var r = 0;
+r = n * m + 1;
